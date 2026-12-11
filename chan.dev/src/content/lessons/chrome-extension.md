@@ -10,7 +10,7 @@ sequence: chrome-extension
   - [chrome.runtime](https://developer.chrome.com/extensions/runtime#method-sendMessage)
   - [chrome.storage](https://developer.chrome.com/extensions/storage)
   - [permissions](https://developer.chrome.com/extensions/permissions)
-  * [Debugging Extensions](https://developer.chrome.com/extensions/tut_debugging)
+  * [Debugging Extensions](https://developer.chrome.com/docs/extensions/get-started/tutorial/debug)
 - [Extending DevTools](https://developer.chrome.com/extensions/devtools)
   - [overview](https://developer.chrome.com/extensions/overview)
 - [tabs.executeScript](https://developer.chrome.com/extensions/tabs#method-executeScript)
