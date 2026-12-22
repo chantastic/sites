@@ -9,7 +9,7 @@
 	"scripts": {
 		"dev": "astro dev",
 		"start": "astro dev",
-		"build": "astro build --remote",
+		"build": "astro build",
 		"build:local": "op run --env-file='./.env' -- npm run build",
 		"refresh:talks": "node scripts/refresh-talks.mjs",
 		"postbuild": "pagefind --site dist",
